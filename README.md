@@ -121,8 +121,6 @@ Use this test data if you want to pre-populate `data.json` before calling endpoi
 curl http://localhost:3000/
 ```
 
-Expected response:
-
 ```json
 {
   "message": "Task Manager API is running",
