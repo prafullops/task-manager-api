@@ -1,3 +1,12 @@
 {
-  "tasks": []
+  "tasks": [
+    {
+      "id": "d15709de-27ab-4060-8be8-863c34c6268a",
+      "title": "Create unit tests",
+      "description": "Write tests for task creation and update routes.",
+      "completed": false,
+      "createdAt": "2026-06-20T05:07:54.026Z",
+      "updatedAt": "2026-06-20T05:07:54.026Z"
+    }
+  ]
 }
